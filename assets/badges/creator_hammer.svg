@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none">
+  <defs>
+    <linearGradient id="hp-top" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#A78BFA"/>
+      <stop offset="100%" stop-color="#8B5CF6"/>
+    </linearGradient>
+    <linearGradient id="hp-left" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7C3AED"/>
+      <stop offset="100%" stop-color="#5B21B6"/>
+    </linearGradient>
+    <linearGradient id="hp-right" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#6D28D9"/>
+      <stop offset="100%" stop-color="#4C1D95"/>
+    </linearGradient>
+    <linearGradient id="wood-handle" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#855836"/>
+      <stop offset="45%" stop-color="#B88352"/>
+      <stop offset="100%" stop-color="#6F4628"/>
+    </linearGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E4E4E7"/>
+      <stop offset="55%" stop-color="#9CA3AF"/>
+      <stop offset="100%" stop-color="#52525B"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Centered Isometric Hermit Purple Studded Block -->
+  <polygon points="32,10 54,22 32,34 10,22" fill="url(#hp-top)" stroke="#09090B" stroke-width="2.4" stroke-linejoin="round"/>
+  <polygon points="10,22 32,34 32,54 10,42" fill="url(#hp-left)" stroke="#09090B" stroke-width="2.4" stroke-linejoin="round"/>
+  <polygon points="54,22 32,34 32,54 54,42" fill="url(#hp-right)" stroke="#09090B" stroke-width="2.4" stroke-linejoin="round"/>
+
+  <!-- 4 Clean Flat Studs on Top Diamond -->
+  <ellipse cx="32" cy="16.5" rx="4.5" ry="2.5" fill="#DDD6FE" stroke="#09090B" stroke-width="1.5"/>
+  <ellipse cx="21" cy="22" rx="4.5" ry="2.5" fill="#DDD6FE" stroke="#09090B" stroke-width="1.5"/>
+  <ellipse cx="43" cy="22" rx="4.5" ry="2.5" fill="#DDD6FE" stroke="#09090B" stroke-width="1.5"/>
+  <ellipse cx="32" cy="27.5" rx="4.5" ry="2.5" fill="#DDD6FE" stroke="#09090B" stroke-width="1.5"/>
+
+  <!-- Upright Wooden Hammer Handle -->
+  <path d="M 28.2,20 L 35.8,20 C 37.5,33 38.8,45 36.8,58.5 L 27.2,58.5 C 25.2,45 26.5,33 28.2,20 Z"
+        fill="url(#wood-handle)" stroke="#09090B" stroke-width="2.4" stroke-linejoin="round"/>
+
+  <!-- Steel Hammer Collar -->
+  <path d="M 26.5,14 L 37.5,14 L 36.2,21 L 27.8,21 Z"
+        fill="#52525B" stroke="#09090B" stroke-width="2.2" stroke-linejoin="round"/>
+
+  <!-- Steel Claw Hammer Head (Curved Left Claw + Cylindrical Striking Face) -->
+  <path d="M 10,14.5 C 14,7.5 21,5.5 31,5.5 L 40,5.5 L 40,8.2 L 45.5,8.2 L 45.5,6 L 52,6 C 53.5,6 54,7.5 54,10.8 C 54,14 53.5,15.5 52,15.5 L 45.5,15.5 L 45.5,13.3 L 40,13.3 L 40,15.2 L 36.5,15.2 C 31,15.2 28.5,13.2 25,11.5 C 20,9.5 14.5,11 11.5,16 Z"
+        fill="url(#steel)" stroke="#09090B" stroke-width="2.4" stroke-linejoin="round"/>
+</svg>

@@ -1,0 +1,31 @@
+# Secrets & environment
+.env
+.env.local
+*.keystore
+*.jks
+
+# Rust
+hermit-core/target/
+**/*.rs.bk
+
+# macOS / Swift
+macos/.build/
+macos/Hermit/Libs/*.a
+*.xcuserstate
+DerivedData/
+
+# Android / Gradle
+android/.gradle/
+android/build/
+android/app/build/
+android/app/src/main/jniLibs/
+android/local.properties
+
+# Local SQLite databases & backups
+*.db
+*.db-shm
+*.db-wal
+*.hermit
+
+# OS
+.DS_Store

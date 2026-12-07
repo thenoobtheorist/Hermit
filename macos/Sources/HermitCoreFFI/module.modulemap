@@ -1,0 +1,4 @@
+module hermit_coreFFI {
+    header "hermit_coreFFI.h"
+    export *
+}
